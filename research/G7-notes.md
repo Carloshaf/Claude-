@@ -76,3 +76,39 @@ Fetched 2026-11-30. Read-only research.
 - Upload (to drafts/inbox) endpoint: at most 5 pending shares per 24h (search snippet of developers.tiktok.com/docs/en/content-posting-api-reference-upload-video) | undated | 1 (snippet) | M
 - TikTok native Video Scheduler (web upload page): schedule "from 15 minutes to 10 days in advance" for creators and Business Accounts (TikTok for Business blog, older post) | https://ads.tiktok.com/business/en-US/blog/introducing-video-scheduler-now-you-can-plan-tiktoks-in-advance | old (2021), fetched 2026-11-30 | 1 | M (window may have changed)
 - Newer claims of a 30-day window in the TikTok Studio app come from Buffer's TikTok post and user discover pages; no support.tiktok.com page read -> exact window UNVERIFIED (10 vs 30 days); existence of the native scheduler is confirmed | https://www.tiktok.com/@bufferapp/video/7696486766458440974 | undated | 2 | L
+
+## Q10. YouTube: Brand Accounts / channel permissions
+- YouTube channel permissions let you give others access "without sharing your Google Account"; granting access is "safer than sharing your password or other sensitive sign in details". Roles: Owner (full, incl. delete channel and permissions; ownership not transferable), Manager (edit, manage content and permissions; can't delete channel), Editor (edit, upload and publish; can't delete or manage permissions), Editor (Limited) (no revenue data), Subtitle Editor, Viewer, Viewer (Limited). Brand Account channels must migrate to channel permissions before adding/removing access. No max number of people stated | https://support.google.com/youtube/answer/9481328 | undated (©2026), fetched 2026-11-30 | 1 | H
+- -> This is the only Tier 1 page found that explicitly says role-based access is safer than password sharing (YouTube). For Meta/TikTok the same conclusion is judgment based on their task/role systems.
+- Brand Accounts: since 2021-08-04 Brand Accounts can only be linked to YouTube channels ("limited to YouTube"); must have one primary owner; owners must be owner for 7 days before deleting/restoring; listed at myaccount.google.com/brandaccounts | https://support.google.com/youtube/answer/7001996 | undated (©2026), fetched 2026-11-30 | 1 | H
+- One Google Account can manage up to 100 channels (search snippet of "Switch between channels on a Google Account"; page body not read) | https://support.google.com/youtube/answer/3046356 | undated | 1 (snippet) | M
+
+## Q11. Third-party schedulers (official API vs login-as-user)
+- Buffer (Instagram): auto-publish needs Business/Creator (professional) account; personal accounts only via notification publishing "Due to API limitations"; connects via Instagram Login or Facebook Login (OAuth permission request, not password); auto-publishes images, carousels, videos, Reels, Stories; Story stickers/links/polls/music need notification publishing; up to 5 collaborators on posts/Reels; trial Reels supported but not with collaborators; product tags not supported; reposts can't be scheduled; "up to 5 hashtags and 20 mentions"; 50 posts per 24h | https://support.buffer.com/article/554-using-instagram-with-buffer | last updated 2026-11-25 | 2 | H
+- Later / Hootsuite / Metricool: use the same Meta Content Publishing API per vendor/blog pages; their Meta Business Partner status NOT confirmed against Meta's partner directory -> UNVERIFIED (status), though API-based publishing via OAuth is what Meta's docs (Q5) support.
+- Rule of thumb (sourced): tools connecting through OAuth/official API (Instagram Login, Facebook Login, TikTok audited Content Posting API, YouTube channel permissions) = allowed; tools that take your password or automate access/actions = against IG Terms ("automated way without our express permission"), the data-scraping restriction page, the likes/followers apps page, and TikTok's ban on "automation tools, scripts, or other tricks" (sources in Q1, Q4, Q8).
+- Instagram Accounts Center / per-IP / device limits for teams logging in from many phones: no official numbers -> UNVERIFIED.
+
+## Q12. Proposed staff workflow & daily checklist
+Legend: [S] = sourced platform rule/feature (source in sections above); [J] = operational judgment, not a platform rule.
+
+### Setup (once per persona)
+1. [S] Convert each persona to an Instagram professional (Creator/Business) account; public account (needed for native scheduling and API publishing) — Q5, Q11.
+2. [J] One persona = one dedicated business-owned email + business-owned phone/eSIM; owner (not staff) holds credentials in a password manager.
+3. [S] Turn on 2FA with an authentication app (recommended by Instagram; multiple devices can receive codes); store backup codes owner-only — Q4.
+4. [J] Separate Accounts Centers per persona (or small groups), because accounts in one Accounts Center are linked; keep a written owner map. (Linking behaviour partly UNVERIFIED — Q2.)
+5. [S] Link each IG account (via its Facebook Page if needed) to the company Meta business portfolio; an IG account can be in only one portfolio; you can create max 2 portfolios yourself (snippet) — Q3. 20 personas: one portfolio is enough unless Meta caps it (cap UNVERIFIED).
+6. [S] Add staff to the portfolio with Basic/partial access and only the tasks they need (Content, Community Activity, Messages, Insights); never "Everything"/Full control — Q3, Q5.
+7. [S] Disclosure: AI label on each post + "IA" in name/bio; misrepresentation/fictional-character rules require clarity — Q1. TikTok requires AI labels on realistic AI content — Q8.
+8. [S] TikTok: link each account to a Business Center by QR authorization (≤200 accounts/BC), give staff Operator or Analyst roles — Q7. YouTube: Owner = company account; staff = Editor (Limited) — Q10.
+9. [S] Never connect any app that asks for the password or offers likes/followers/automated follows — Q4.
+
+### Daily checklist per staff member (each persona they run)
+1. [S] Open Account Status for each persona; log any restriction or recommendation-ineligibility; stop and escalate if anything is flagged — Q6 (Original Content Guidelines).
+2. [S] Schedule/publish the day's posts via Business Suite Planner, Instagram native scheduler (≤25/day, ≤30 days ahead) or an OAuth-based tool (Buffer etc.) — Q5, Q11. 5 items/day is far under every limit.
+3. [S] Every asset unique to that persona (no same file/caption on two personas; "copied exactly from another account" is listed as unoriginal) — Q6. [J] Formats/trends may be reused; footage, images, captions may not.
+4. [S] AI label switched on before publishing; collab posts published manually (not schedulable natively) — Q5.
+5. [J] Engagement (replies to comments/DMs) done by a human, by hand, in the persona's own voice; no copy-pasted identical comments across personas ("repetitive comments" = spam per Community Guidelines [S] — Q6).
+6. [J] Staggered posting times between personas; no cross-persona engagement rings (likes/comments between our own accounts) — risk of looking like inauthentic engagement; Meta prohibits "connected network of inauthentic Meta assets" delivering fake engagement [S, older policy version — Q1].
+7. [J] Log daily: followers, reach per post, any warnings, time spent — feeds the weekly review.
+8. [J] Weekly: owner audits portfolio/Business Center/YouTube member lists and removes anyone who left; rotate nothing manually (no passwords to rotate if staff never had them).
