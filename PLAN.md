@@ -13,11 +13,11 @@
 - [x] G4 Paid growth (boost/promote/ads, BR costs, objectives, ad policy, R$100/300/500 tests, stop-loss)
 - [x] G5 Lead collection (link-in-bio, broadcast channels, WhatsApp/Telegram, email, rules)
 - [x] G6 Case studies (Aitana, Miquela, BR AI profiles – verified vs claimed)
-- [ ] G7 Scaling 10-20 profiles (device/number/account limits, team access, schedulers, spam patterns, workflow)
+- [x] G7 Scaling 10-20 profiles (device/number/account limits, team access, schedulers, spam patterns, workflow)
 
 ## Merge
-- [ ] Merge notes into research-notes.md
-- [ ] Merge + score tactics.csv
+- [x] Merge notes into research-notes.md
+- [x] Merge + score tactics.csv
 - [ ] Draft growth-strategy.md
 
 ## Red team + verification
