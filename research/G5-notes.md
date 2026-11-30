@@ -51,3 +51,32 @@ Research date: 2026-11-30. Read-only.
 - Practical reading (my synthesis, not ANPD text): for an AI persona with no prior customer relationship, explicit opt-in consent (unticked box, purpose stated: "receber e-mails/mensagens de WhatsApp da [persona], perfil gerado por IA"), logged with timestamp/source, plus unsubscribe in every message is the safe basis | synthesis of Arts. 7-9 + ANPD guide | 2026-11-30 | - | M
 - No Brazilian statute specific to email spam found (no CAN-SPAM equivalent) -> UNVERIFIED; LGPD + WhatsApp policy opt-in are the operative rules
 - ECA Digital (Lei 15.211/2025) in force 2026-03-17: providers of content inappropriate for under-18s must use "mecanismos confiáveis de verificação de idade a cada acesso" (self-declaration not enough); fines up to 10% of revenue or R$10-1,000 per user capped at R$50 million | https://www12.senado.leg.br/noticias/materias/2026/03/17/eca-digital-para-protecao-on-line-de-criancas-e-adolescentes-entra-em-vigor | 2026-03-17 | 1 (Senado) | H — relevant if any linked destination hosts adult content for Brazilian users
+
+## 6. Instagram broadcast channels (gap-filled from search index)
+- Help Center: channels "can be started by a public account with more than 1,000 followers"; feature "slowly being released ... not available to everyone"; full eligibility list not machine-readable (page JS-rendered) | https://help.instagram.com/783859809732797 | undated, fetched 2026-11-30 (via search index) | 1 (via index) | M. Personal vs professional account requirement and any 18+ rule = UNVERIFIED (Tier 3 sources conflict)
+- Broadcast channels launched 2023-02-16 for creators; 2024-12 update added replies, prompts and insights | https://about.fb.com/news/2023/02/instagram-broadcast-channels-creators-deepen-connections-with-followers/ ; https://about.fb.com/news/2024/12/get-closer-to-your-community-with-replies-prompts-and-insights/ | 2023-02-16 / 2024-12 | 1 | H (existence) — implication: a 0-follower persona cannot open a channel until >1,000 followers
+
+## 7. TikTok
+- TikTok Community Guidelines (released 2026-08-25, effective 2026-09-24), Accounts & Features: "If a link breaks our rules, we'll remove it"; TikTok may temporarily stop users posting links; severe violations -> account ban; 13+ to have an account, 16+ for DMs, 18+ for LIVE and monetization; no follower threshold stated for links | https://www.tiktok.com/community-guidelines/en/accounts-features | released 2026-08-25, effective 2026-09-24 | 1 | H
+- In TikTok Shop markets, TikTok reduces visibility of "content directing users to purchase products off-platform" | same URL | 2026-08-25 | 1 | H
+- TikTok Sensitive & Mature Themes: no sexual activity or services, including seeking/offering sexual services, sexual chats, webcam streaming of adult content | https://www.tiktok.com/safety/en/policies-and-engagement/sensitive-mature-themes | 2026 version, fetched 2026-11-30 (via index) | 1 | M
+- TikTok Integrity & Authenticity: prohibits trading services that artificially boost engagement; removes fake likes/followers; content asking people to inflate likes/follows is ineligible for FYF | https://www.tiktok.com/community-guidelines/en/integrity-authenticity | released 2026-08-25, effective 2026-09-24 | 1 | H
+- Bio website link eligibility "1,000 followers OR (verified/registered) business account"; website field refuses other social-app URLs — only Tier 3 blogs / user videos; support.tiktok.com page not machine-readable -> UNVERIFIED | e.g. https://outfeed.ai/blog/tiktok-link-in-bio/ | 2026, fetched 2026-11-30 | 3 | L
+
+## 8. Linktree (Tier 1 for Linktree)
+- Linktree Community Standards (effective 2025-04-09): may "create links to adult content as long as it is legal in your region" (must be marked sensitive; label may be auto-applied) and "advertise adult media that you create and sell on other platforms"; may NOT upload adult media/nudity to the Linktree page (avatar, thumbnails, backgrounds etc.), embed feeds that display adult content, "advertise full service sex work", "share adult content created with generative AI to impersonate another individual", or use LinkApps/commerce/payment-locked links to distribute adult content; no payments/donations for adult content via Linktree | https://linktr.ee/s/community-standards | effective 2025-04-09 (current page) | 1 | H
+- Linktree spam rules prohibit "creating a large number of accounts to advertise goods/services/domains" and "... to collect affiliate per-click funds" -> 10-20 persona Linktrees all pushing the same domain is a risk; one profile per distinct persona, distinct content | https://linktr.ee/s/community-standards | 2025-04-09 | 1 | H (rule) / interpretation M
+- Linktree also bars linking to sites that collect personal information under false pretenses -> lead forms must state clearly who (AI persona operator) collects the data | https://linktr.ee/s/community-standards | 2025-04-09 | 1 | H
+- Not found: any official Instagram statement that linktr.ee or other link-in-bio domains are restricted, nor that a Linktree "sensitive" interstitial affects Instagram reach -> UNVERIFIED
+
+## UNVERIFIED summary
+- Minimum account age / criteria before a new IG account gets the Story link sticker
+- IG broadcast channel: account type and age requirements beyond ">1,000 followers, public"
+- Meta One per-post link caps (4/8/12) and Brazil BRL pricing
+- Any IG ban/limit on URL shorteners or link-in-bio domains
+- Whether Meta enforces links to mixed SFW/NSFW subscription profiles as solicitation
+- TikTok bio-link follower threshold
+- Instagram API numeric DM/private-reply caps
+- Meta partner-directory confirmation of ManyChat
+- Whether an AI-persona chat bot is allowed on WhatsApp Business API after the 2026-01-15 AI-provider terms
+- Brazilian email anti-spam statute (none found)
