@@ -18,7 +18,7 @@
 ## Merge
 - [x] Merge notes into research-notes.md
 - [x] Merge + score tactics.csv
-- [ ] Draft growth-strategy.md
+- [x] Draft growth-strategy.md
 
 ## Red team + verification
 - [ ] Red-team subagent (did not research)
