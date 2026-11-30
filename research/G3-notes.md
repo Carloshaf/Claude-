@@ -43,3 +43,19 @@ Format: claim | source URL | page date (or "undated, fetched 2026-11-30") | tier
 - Snapchat 6.75M (3.2% pop), male 27.0% | same | 2026-11-05 | 2 | H
 - Kwai: no ad-reach figure; GWI survey cited in report: 35.2% of internet users 16-64 used Kwai in past month | same | 2026-11-05 | 2 | M
 - Prior year (Digital 2026 Brazil, pub. 2025-11-08): TikTok 131M adults (male 58.6%), Instagram 147M, YouTube 150M, Facebook 109M -> TikTok grew ~+21M adult ad reach YoY, Instagram/Facebook flat-to-down | https://datareportal.com/reports/digital-2026-brazil | 2025-11-08 | 2 | H
+
+### Pinterest
+- Pinterest labels image Pins it detects as possibly GenAI-generated/modified ("AI modified" label, close-up view, bottom-left), using metadata + classifiers that detect GenAI "even if the content doesn't have obvious markers"; rolled out globally | https://newsroom.pinterest.com/en-gb/news/introducing-gen-ai-labels | 2025-04-30 (Tier 1, still live) | 1 | H (via search snippet of the page) 
+- Users can "see fewer" GenAI Pins per category via Settings > "refine your recommendations"; categories include beauty, entertainment, men's/women's/children's fashion, health, sport (food & drink added 2025-12-12) -> exactly our niches (fashion, fitness/health, sport) can be down-weighted by users who opt out of AI | https://newsroom.pinterest.com/en-gb/news/pinterest-rolls-out-new-tools-to-give-users-more-control-over-gen-ai-content/ | 2025-10-16, updated 2025-12-12 | 1 | H
+- Pinterest Brazil audience is 72.5% female per ad tools (male 27.5%) -> poor fit for a male 25-55 target | https://datareportal.com/reports/digital-2027-brazil | 2026-11-05 | 2 | H
+
+### X
+- help.x.com returns HTTP 403 to the fetcher -> X rules pages could NOT be read directly. Per search snippets of help.x.com: parody/commentary/fan (PCF) accounts must add a PCF label and should include terms such as "parody", "fake", "fan" or "commentary" in name/bio; impersonation prohibited | https://help.x.com/en/rules-and-policies/manipulated-media ; https://help.x.com/rules-and-policies/authenticity | undated, fetched 2026-11-30 (snippet only) | 1 (snippet) | M
+- X began PCF self-applied labels shown on profile and posts | https://techcrunch.com/2025/01/09/x-says-it-is-rolling-out-labels-for-parody-accounts | 2025-01-09 | 2 | M
+- X (March 2026) to require AI labels on armed-conflict videos from paid creators and was testing a broader toggle for marking posts as synthetic | https://www.engadget.com/social-media/x-to-require-ai-labels-on-armed-conflict-videos-from-paid-creators-citing-times-of-war-183631400.html | 2026-03 | 2 | M
+- Whether a disclosed fictional AI persona needs the PCF label on X: UNVERIFIED (no Tier 1 text readable).
+
+### Kwai (Kuaishou)
+- Kwai policy hub (pt-BR) only states the Community Guidelines describe what is not allowed; copyright policy: "Os criadores só devem enviar vídeos que eles fizeram ou que estão autorizados a usar" | https://www.kwai.com/pt-BR/safety/policies | undated, fetched 2026-11-30 | 1 | H
+- Kwai Community Guidelines page (https://www.kwai.com/pt-BR/legal?type=3) is JS-rendered; text could NOT be read -> Kwai rules on AI labelling, impersonation, AI personas, unoriginal content: UNVERIFIED
+- Kwai 2026 electoral compliance plan (TSE) reportedly says labelling of synthetic content in organic posts applies only partially (search snippet; PDF returned 403) | https://www.justicaeleitoral.jus.br/desinformacao/arquivos/plano-de-conformidade/kwai-camadapublicaiplanoconformidadeeleitoralkwai2026.pdf | 2026 (Portaria TSE 463 of 2026-07-27) | 1 (snippet) | L
