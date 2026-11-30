@@ -83,3 +83,7 @@ Format: claim | source URL | page date | tier | confidence
 - Whether outbound follows/comments on competitors' audiences produce meaningful follower growth (no Tier 1/2 data).
 - TikTok numeric follow limits.
 - Old Instagram CG wording "artificially collect likes, followers, or shares..." as current text.
+
+## Note on G2-tactics.csv
+- speed, effort_h_day and ban_risk values are planning judgements derived from the Tier 1 rules above, not sourced numbers. cost_brl_month = 0 for all rows (organic/manual); prices of bought engagement/bot services were not researched (prohibited anyway). Meta One (Shared access) plan price not verified -> Business Suite (free) listed as the zero-cost route.
+- evidence column = strength of Tier 1/2 support for the row's assessment. For outbound follows/comments the RULES are Tier 1 confirmed but the GROWTH EFFECT is not, so they score evidence 2 -> per RULES.md they go to "Unverified, test carefully", not the main plan.
