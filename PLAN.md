@@ -21,9 +21,9 @@
 - [x] Draft growth-strategy.md
 
 ## Red team + verification
-- [ ] Red-team subagent (did not research)
-- [ ] Fix/remove failures
-- [ ] Verification pass of every number/rule in final doc
-- [ ] Quality gate
-- [ ] report-sources.md
-- [ ] Commit + push
+- [x] Red-team subagent (did not research)
+- [x] Fix/remove failures
+- [x] Verification pass of every number/rule in final doc
+- [x] Quality gate (2 A4 pages; all §1–7 refs MAIN; every number sourced or DR)
+- [x] report-sources.md
+- [x] Commit + push
